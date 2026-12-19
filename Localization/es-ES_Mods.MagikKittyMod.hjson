@@ -1,0 +1,211 @@
+Items: {
+	MagikPortalAccessory: {
+		DisplayName: Amuleto del Limbo
+		Tooltip:
+			'''
+			"Capaz de abrir portales a cualquier lugar... incluso al Infierno."
+			Pulsa "Portal de Magik" y haz clic en el mundo para abrir un portal al Inframundo
+			En el Inframundo, el portal se abre directamente hacia la superficie
+			Solo quien abre el portal elige el bioma de destino; los demás viajan con él
+			Pulsa "Discos de paso" para saltar 10 bloques entre dos portales
+			Pulsa "Guardar lugar" para marcar tu propio destino
+			Enfriamiento: 1 minuto (portal) y 5 segundos (discos de paso)
+			'''
+	}
+
+	KittyPhaseAccessory: {
+		DisplayName: Colgante Fantasma de Kitty
+		Tooltip:
+			'''
+			"Puedo atravesar cualquier cosa. Literalmente."
+			Pulsa el atajo "Intangibilidad de Kitty" para volverte intangible y semitransparente
+			No recibes daño ni efectos negativos y atraviesas bloques durante 7 segundos
+			Los enemigos que atraviesas quedan desorientados y ardiendo
+			Vuelve a pulsar el atajo para cancelarla antes y gastar menos enfriamiento
+			Enfriamiento: 30 segundos
+			'''
+	}
+
+	Soulsword: {
+		DisplayName: Alma-Espada
+		Tooltip:
+			'''
+			El arma legendaria de Magik, forjada con el poder del Limbo
+			Dispara una hoja espectral al golpear
+			'''
+	}
+
+	ShadowcatFang: {
+		DisplayName: Colmillo de Shadowcat
+		Tooltip:
+			'''
+			El arma de Kitty Pryde, forjada a partir de su poder de intangibilidad
+			Dispara una garra fantasmal que atraviesa a los enemigos al golpear
+			'''
+	}
+
+	LockheedItem: {
+		DisplayName: Lockheed
+		Tooltip:
+			'''
+			El leal dragón mascota de Kitty Pryde
+			Escupe llamaradas a los enemigos cercanos
+			Sube de nivel al matar enemigos: +15% de daño por nivel
+			'''
+	}
+
+	AlmaDelInfierno: {
+		DisplayName: Alma del Infierno
+		Tooltip:
+			'''
+			Un alma ardiente atrapada en el Inframundo
+			La sueltan los enemigos del Inframundo en Hardmode
+			'''
+	}
+
+	EsenciaDelLimbo: {
+		DisplayName: Esencia del Limbo
+		Tooltip:
+			'''
+			Destila el poder de las dimensiones infernales
+			Material usado para forjar un amuleto mistico capaz de crear portales.
+			'''
+	}
+
+	EstrellaEspectral: {
+		DisplayName: Estrella Espectral
+		Tooltip:
+			'''
+			Una estrella que atraviesa la materia
+			Material del Colgante Fantasma de Kitty
+			'''
+	}
+
+	MagikHead: {
+		DisplayName: Cuernos de Magik
+		Tooltip: Atuendo de vanidad inspirado en Magik
+	}
+
+	MagikBody: {
+		DisplayName: Túnica de Magik
+		Tooltip: Atuendo de vanidad inspirado en Magik
+	}
+
+	MagikLegs: {
+		DisplayName: Botas de Magik
+		Tooltip: Atuendo de vanidad inspirado en Magik
+	}
+
+	KittyBody: {
+		DisplayName: Camisa y capa de Kitty
+		Tooltip: Atuendo de vanidad inspirado en Kitty Pryde
+	}
+
+	KittyLegs: {
+		DisplayName: Pantalón de Kitty
+		Tooltip: Atuendo de vanidad inspirado en Kitty Pryde
+	}
+}
+
+Buffs: {
+	LockheedBuff: {
+		DisplayName: Lockheed
+		Description: Lockheed vuela a tu lado y ataca a los enemigos cercanos
+	}
+
+	SuffocatingDebuff: {
+		DisplayName: Asfixia
+		Description: Estás atrapado dentro de un bloque
+	}
+}
+
+Projectiles: {
+	MagikOverworldPortal.DisplayName: Portal de la superficie
+	MagikHellPortal.DisplayName: Portal del Inframundo
+	MagikDashPortal.DisplayName: Portal de paso
+	MagikArrivalPortal.DisplayName: Portal de llegada
+	SoulswordProjectile.DisplayName: Hoja Espectral
+	ShadowcatFangProjectile.DisplayName: Garra Fantasmal
+	LockheedPet.DisplayName: Lockheed
+	LockheedFlame.DisplayName: Llama de Lockheed
+}
+
+Keybinds: {
+	"Portal de Magik.DisplayName": Magik: abrir portal
+	MagikDash.DisplayName: Magik: Discos de paso (salto con portales)
+	MagikSaveSpot.DisplayName: Magik: guardar este lugar (destino «Mi lugar» del portal)
+	"Intangibilidad de Kitty.DisplayName": Kitty: intangibilidad (pulsa de nuevo para cancelar)
+	"Bioma de Magik 1.DisplayName": Menú del portal 1: Bosque / Spawn
+	"Bioma de Magik 2.DisplayName": Menú del portal 2: Jungla
+	"Bioma de Magik 3.DisplayName": Menú del portal 3: Nieve
+	"Bioma de Magik 4.DisplayName": Menú del portal 4: Desierto
+	"Bioma de Magik 5.DisplayName": Menú del portal 5: Océano
+	"Bioma de Magik 6.DisplayName": Menú del portal 6: Corrupción / Cremisí
+	"Bioma de Magik 7.DisplayName": Menú del portal 7: Mazmorra
+	"Bioma de Magik 8.DisplayName": Menú del portal 8: Sagrado
+	"Bioma de Magik 9.DisplayName": Menú del portal 9: Mi lugar guardado
+	"Bioma de Magik 10.DisplayName": Menú del portal 0: Volver al origen
+}
+
+Configs: {
+	CooldownConfig: {
+		DisplayName: Barras de enfriamiento
+
+		BarScale: {
+			Label: Tamaño de las barras de habilidad
+			Tooltip: Tamaño de las barras de Magik y Kitty sobre el personaje.
+		}
+	}
+}
+
+Messages: {
+	PortalWaitForOwner: Solo {0} puede elegir el destino de este portal. Espera a que lo elija.
+	PortalTravelToOwnerDestination: Viajas al destino que ha elegido {0}.
+	CooldownReady: ¡Listo!
+	// --- Lockheed: level cap ---
+	LockheedCapHintHardmode: Tope: Hardmode
+	LockheedCapHintMoonLord: Tope: Moon Lord
+	LockheedCapMessageHardmode: Lockheed ha alcanzado el nivel {0}, su máximo antes del Hardmode. Derrota al Muro de Carne para que pueda seguir mejorando.
+	LockheedCapMessageMoonLord: Lockheed ha alcanzado el nivel {0}, su máximo antes de vencer a Moon Lord. Derrota a Moon Lord para que pueda seguir mejorando.
+	LockheedLevelUp: ¡Nivel {0}!
+	LockheedMaxLevel: MAX
+	// --- Magik: Step Discs ---
+	DashNoAccessory: "[Magik] Discos de paso: no llevas el accesorio equipado."
+	DashOnCooldown: Discos de paso en enfriamiento ({0}s).
+	DashPathBlocked: Discos de paso: camino bloqueado.
+	// --- Magik: portal ---
+	PortalOnCooldown: El portal de Magik está en enfriamiento ({0}s).
+	PortalChoosePoint: Elige un punto del mundo con clic izquierdo para abrir el portal de Magik.
+	PortalCancelled: Cancelada la apertura del portal.
+	PortalActivated: Portal activado: viajando al Inframundo...
+	PortalOpenedUnderworld: ¡Se ha abierto un portal! Acércate para viajar al Inframundo.
+	PortalOpenedSurface: ¡Se ha abierto un portal! Acércate para elegir un bioma de la superficie.
+	// --- Kitty: intangibility ---
+	KittyPhaseOnCooldown: La intangibilidad de Kitty está en enfriamiento ({0}s).
+	// --- Save Spot ---
+	SaveSpotTimeout: Has dejado pasar el tiempo: tu lugar guardado NO se ha cambiado.
+	SaveSpotNoAccessory: "[Magik] Para guardar un lugar necesitas llevar equipado el accesorio de Magik."
+	SaveSpotConfirmReplace: Ya tienes un lugar guardado en este mundo. Si quieres REEMPLAZARLO por donde estás ahora, pulsa [{0}] otra vez en los próximos 5 segundos.
+	SaveSpotReplaced: Lugar guardado reemplazado. Desde el portal del Inframundo podrás volver aquí con la opción «Mi lugar».
+	SaveSpotSaved: Lugar guardado. Desde el portal del Inframundo podrás volver aquí con la opción «Mi lugar». Si vuelves a pulsar esta tecla, te pedirá confirmación antes de reemplazarlo.
+	// --- Biome menu ---
+	BiomeNoCustomSpot: Aún no has guardado ningún lugar en este mundo. Usa la tecla «Guardar lugar» donde quieras volver.
+	BiomeNoReturnPoint: No hay un lugar de origen guardado: solo se recuerda el sitio desde el que entraste al portal.
+	// --- Biome menu: names ---
+	BiomeForest: Bosque / Spawn
+	BiomeJungle: Jungla
+	BiomeSnow: Nieve
+	BiomeDesert: Desierto
+	BiomeOcean: Océano
+	BiomeCorruption: Corrupción
+	BiomeCrimson: Cremisí
+	BiomeDungeon: Mazmorra
+	BiomeHallow: Sagrado
+	BiomeMySpot: Mi lugar
+	BiomeMySpotEmpty: Mi lugar (vacío)
+	BiomeReturnOrigin: Volver al origen
+	BiomeReturnNoOrigin: Volver (sin origen)
+	// --- Biome menu: UI ---
+	BiomeMenuTitle: Elige un bioma
+	BiomeMenuHint: Clic o tecla  ·  Aléjate para cancelar
+}

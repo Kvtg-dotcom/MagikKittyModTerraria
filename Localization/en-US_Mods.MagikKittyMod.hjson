@@ -1,0 +1,211 @@
+Items: {
+	MagikPortalAccessory: {
+		DisplayName: Amulet of Limbo
+		Tooltip:
+			'''
+			"Capable of opening portals anywhere... even to Hell."
+			Press "Magik Portal" and click on the world to open a portal to the Underworld
+			In the Underworld, the portal opens directly to the surface
+			Only the one who opens the portal chooses the destination biome; the others travel with them
+			Press "Step Discs" to jump 10 blocks between two portals
+			Press "Save Spot" to mark your own destination
+			Cooldown: 1 minute (portal) and 5 seconds (step discs)
+			'''
+	}
+
+	KittyPhaseAccessory: {
+		DisplayName: Kitty's Ghost Pendant
+		Tooltip:
+			'''
+			"I can pass through anything. Literally."
+			Press the "Kitty Intangibility" keybind to turn intangible and semi-transparent
+			You take no damage or negative effects and pass through blocks for 7 seconds
+			Enemies you pass through become disoriented and burning
+			Press the keybind again to cancel it early and spend less cooldown
+			Cooldown: 30 seconds
+			'''
+	}
+
+	Soulsword: {
+		DisplayName: Soul-Sword
+		Tooltip:
+			'''
+			Magik's legendary weapon, forged with the power of Limbo
+			Fires a spectral blade on hit
+			'''
+	}
+
+	ShadowcatFang: {
+		DisplayName: Shadowcat Fang
+		Tooltip:
+			'''
+			Kitty Pryde's weapon, forged from her intangibility power
+			Fires a ghostly claw that passes through enemies on hit
+			'''
+	}
+
+	LockheedItem: {
+		DisplayName: Lockheed
+		Tooltip:
+			'''
+			Kitty Pryde's loyal pet dragon
+			Breathes flames at nearby enemies
+			Levels up on enemy kills: +15% damage per level
+			'''
+	}
+
+	AlmaDelInfierno: {
+		DisplayName: Soul of Hell
+		Tooltip:
+			'''
+			A burning soul trapped in the Underworld
+			Dropped by Underworld enemies in Hardmode
+			'''
+	}
+
+	EsenciaDelLimbo: {
+		DisplayName: Essence of Limbo
+		Tooltip:
+			'''
+			Distills the power of the infernal dimensions
+			Material used to forge a mystic amulet capable of creating portals.
+			'''
+	}
+
+	EstrellaEspectral: {
+		DisplayName: Spectral Star
+		Tooltip:
+			'''
+			A star that passes through matter
+			Material for Kitty's Ghost Pendant
+			'''
+	}
+
+	MagikHead: {
+		DisplayName: Magik's Horns
+		Tooltip: Vanity outfit inspired by Magik
+	}
+
+	MagikBody: {
+		DisplayName: Magik's Robe
+		Tooltip: Vanity outfit inspired by Magik
+	}
+
+	MagikLegs: {
+		DisplayName: Magik's Boots
+		Tooltip: Vanity outfit inspired by Magik
+	}
+
+	KittyBody: {
+		DisplayName: Kitty's Shirt and Cape
+		Tooltip: Vanity outfit inspired by Kitty Pryde
+	}
+
+	KittyLegs: {
+		DisplayName: Kitty's Pants
+		Tooltip: Vanity outfit inspired by Kitty Pryde
+	}
+}
+
+Buffs: {
+	LockheedBuff: {
+		DisplayName: Lockheed
+		Description: Lockheed flies by your side and attacks nearby enemies
+	}
+
+	SuffocatingDebuff: {
+		DisplayName: Suffocation
+		Description: You are trapped inside a block
+	}
+}
+
+Projectiles: {
+	MagikOverworldPortal.DisplayName: Surface Portal
+	MagikHellPortal.DisplayName: Underworld Portal
+	MagikDashPortal.DisplayName: Step Portal
+	MagikArrivalPortal.DisplayName: Arrival Portal
+	SoulswordProjectile.DisplayName: Spectral Blade
+	ShadowcatFangProjectile.DisplayName: Ghostly Claw
+	LockheedPet.DisplayName: Lockheed
+	LockheedFlame.DisplayName: Lockheed's Flame
+}
+
+Keybinds: {
+	"Portal de Magik.DisplayName": Magik: open portal
+	MagikDash.DisplayName: Magik: Step Discs (portal jump)
+	MagikSaveSpot.DisplayName: Magik: save this spot ("My Spot" portal destination)
+	"Intangibilidad de Kitty.DisplayName": Kitty: intangibility (press again to cancel)
+	"Bioma de Magik 1.DisplayName": Portal menu 1: Forest / Spawn
+	"Bioma de Magik 2.DisplayName": Portal menu 2: Jungle
+	"Bioma de Magik 3.DisplayName": Portal menu 3: Snow
+	"Bioma de Magik 4.DisplayName": Portal menu 4: Desert
+	"Bioma de Magik 5.DisplayName": Portal menu 5: Ocean
+	"Bioma de Magik 6.DisplayName": Portal menu 6: Corruption / Crimson
+	"Bioma de Magik 7.DisplayName": Portal menu 7: Dungeon
+	"Bioma de Magik 8.DisplayName": Portal menu 8: Hallow
+	"Bioma de Magik 9.DisplayName": Portal menu 9: My saved spot
+	"Bioma de Magik 10.DisplayName": Portal menu 0: Return to origin
+}
+
+Configs: {
+	CooldownConfig: {
+		DisplayName: Cooldown Bars
+
+		BarScale: {
+			Label: Ability bar size
+			Tooltip: Size of the Magik and Kitty bars above the character.
+		}
+	}
+}
+
+Messages: {
+	PortalWaitForOwner: Only {0} can choose this portal's destination. Wait for them to choose.
+	PortalTravelToOwnerDestination: You travel to the destination {0} has chosen.
+	CooldownReady: Ready!
+	// --- Lockheed: level cap ---
+	LockheedCapHintHardmode: Cap: Hardmode
+	LockheedCapHintMoonLord: Cap: Moon Lord
+	LockheedCapMessageHardmode: Lockheed has reached level {0}, its maximum before Hardmode. Defeat the Wall of Flesh so it can keep improving.
+	LockheedCapMessageMoonLord: Lockheed has reached level {0}, its maximum before defeating Moon Lord. Defeat Moon Lord so it can keep improving.
+	LockheedLevelUp: Level {0}!
+	LockheedMaxLevel: MAX
+	// --- Magik: Step Discs ---
+	DashNoAccessory: "[Magik] Step Discs: you don't have the accessory equipped."
+	DashOnCooldown: Step Discs on cooldown ({0}s).
+	DashPathBlocked: Step Discs: path blocked.
+	// --- Magik: portal ---
+	PortalOnCooldown: Magik's portal is on cooldown ({0}s).
+	PortalChoosePoint: Choose a point in the world with left click to open Magik's portal.
+	PortalCancelled: Portal opening cancelled.
+	PortalActivated: Portal activated: traveling to the Underworld...
+	PortalOpenedUnderworld: A portal has opened! Approach it to travel to the Underworld.
+	PortalOpenedSurface: A portal has opened! Approach it to choose a surface biome.
+	// --- Kitty: intangibility ---
+	KittyPhaseOnCooldown: Kitty's intangibility is on cooldown ({0}s).
+	// --- Save Spot ---
+	SaveSpotTimeout: You ran out of time: your saved spot has NOT been changed.
+	SaveSpotNoAccessory: "[Magik] To save a spot you need to have Magik's accessory equipped."
+	SaveSpotConfirmReplace: You already have a saved spot in this world. If you want to REPLACE it with where you are now, press [{0}] again within the next 5 seconds.
+	SaveSpotReplaced: Saved spot replaced. From the Underworld portal you can return here with the "My Spot" option.
+	SaveSpotSaved: Saved spot saved. From the Underworld portal you can return here with the "My Spot" option. If you press this key again, it will ask for confirmation before replacing it.
+	// --- Biome menu ---
+	BiomeNoCustomSpot: You haven't saved any spot in this world yet. Use the "Save Spot" key where you want to return.
+	BiomeNoReturnPoint: There is no saved origin point: only the place you entered the portal from is remembered.
+	// --- Biome menu: names ---
+	BiomeForest: Forest / Spawn
+	BiomeJungle: Jungle
+	BiomeSnow: Snow
+	BiomeDesert: Desert
+	BiomeOcean: Ocean
+	BiomeCorruption: Corruption
+	BiomeCrimson: Crimson
+	BiomeDungeon: Dungeon
+	BiomeHallow: Hallow
+	BiomeMySpot: My Spot
+	BiomeMySpotEmpty: My Spot (empty)
+	BiomeReturnOrigin: Return to Origin
+	BiomeReturnNoOrigin: Return (no origin)
+	// --- Biome menu: UI ---
+	BiomeMenuTitle: Choose a biome
+	BiomeMenuHint: Click or key  ·  Move away to cancel
+}
