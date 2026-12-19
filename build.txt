@@ -1,7 +1,7 @@
 displayName = Magik y Kitty Pryde Mod
 author = KvTg
 version = 1.4.2
-homepage =
+homepage = https://github.com/Kvtg-dotcom/MagikKittyModTerraria
 description = Añade accesorios, dos espadas, una mascota, varios materiales para craftear y sets de vanidad inspirados en Illyana Rasputin (Magik) y Kitty Pryde de los X-Men.
 buildIgnore = .tmp.driveupload
 buildIgnore = .tmp.drivedownload

@@ -1,20 +1,20 @@
-Mod inspirado en dos mutantes de los X-Men: Illyana Rasputin (Magik) y Kitty Pryde.
+Mod inspirado en dos mutantes de los X-Men: Magik y Kitty Pryde.
 
 MAGIK
-- Disco de Paso de Magik (accesorio): abre un portal en el punto del mundo que elijas; al acercarte viajas al Inframundo. Dentro del Inframundo, la habilidad abre directamente un portal hacia la superficie. Cooldown de 1 minuto.
+- Amuleto del Limbo (accesorio): abre un portal en el punto del mundo que elijas; al acercarte viajas al Inframundo. Dentro del Inframundo, la habilidad abre directamente un portal hacia la superficie. Cooldown de 1 minuto.
 - Menú de destinos: al entrar en el portal del Inframundo, el dueño del portal elige a dónde ir (con clic o con las teclas 1-9 y 0): Bosque / Spawn, Jungla, Nieve, Desierto, Océano, Corrupción o Cremisí, Mazmorra, Sagrado (Hardmode), un lugar que hayas guardado y el sitio desde el que viniste. Siempre aparecerás en la superficie. Los demás jugadores viajan al destino que elija el dueño.
 - Discos de paso: salta 10 bloques en la dirección en la que te muevas (W, A, S, D y sus combinaciones) y deja un portal de 2 segundos en la salida y en la llegada. Sube escalones de hasta 2 bloques. Cooldown de 5 segundos.
 - Guardar lugar: marca tu posición actual como destino propio (uno por mundo). Pide confirmación antes de reemplazarlo.
 - Alma-Espada (Soulsword): la icónica espada de Magik, que lanza una hoja espectral luminosa.
 
 KITTY
-- Colgante Fantasma de Kitty (accesorio): te vuelve intangible y semitransparente durante 7 segundos: no recibes daño ni efectos negativos y atraviesas bloques. Los enemigos que atraviesas quedan desorientados y ardiendo. Puedes cancelarla pulsando otra vez el atajo y gastar menos enfriamiento. Cooldown de 30 segundos.
+- Colgante Fantasma (accesorio): te vuelve intangible y semitransparente durante 7 segundos: no recibes daño ni efectos negativos y atraviesas bloques. Los enemigos que atraviesas quedan desorientados y ardiendo. Puedes cancelarla pulsando otra vez el atajo y gastar menos enfriamiento. Cooldown de 30 segundos.
 - Colmillo de Shadowcat: el arma de Kitty, que lanza una garra fantasmal que atraviesa a los enemigos.
 
 LOCKHEED
 - Mascota: el pequeño dragón púrpura de Kitty Pryde. Se encuentra en cofres de la mazmorra (10% de probabilidad).
 - Combate: ataca a los enemigos a 25 bloques de distancia. Vuela hasta ponerse a 3 bloques, los mira y les escupe una llamarada que los deja ardiendo.
-- Niveles: cada muerte suma experiencia (20 muertes para el nivel 2, 2 más por cada nivel siguiente) y cada nivel hace un 15% más de daño. El nivel máximo depende de tu progreso: 15 antes del Hardmode, 32 en Hardmode y 60 tras derrotar a Moon Lord. El nivel se ve junto al icono de su buff.
+- Niveles: cada muerte suma experiencia (20 muertes para el nivel 2, 3 más por cada nivel siguiente) y cada nivel hace un 15% más de daño. El nivel máximo depende de tu progreso: 13 antes del Hardmode, 30 en Hardmode y 60 tras derrotar a Moon Lord. El nivel se ve junto al icono de su buff.
 
 MATERIALES
 - Alma del Infierno: la sueltan los enemigos del Inframundo en Hardmode (10%).
@@ -25,5 +25,5 @@ MATERIALES
 
 EXTRAS
 - Barras de enfriamiento sobre el personaje para Magik, Kitty y los Discos de paso, con tamaño configurable.
-- Sets de vanidad de Magik (cabeza, torso, piernas) y de Kitty (torso, piernas), fabricados con Seda en un Telar (Loom).
+- Sets de vanidad de Magik (cabeza, torso, piernas) y de Kitty (torso, piernas), fabricados con Seda en un Telar.
 - Funciona en multijugador. Todas las teclas se cambian en Configuración > Controles.

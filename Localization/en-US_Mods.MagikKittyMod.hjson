@@ -14,7 +14,7 @@ Items: {
 	}
 
 	KittyPhaseAccessory: {
-		DisplayName: Kitty's Ghost Pendant
+		DisplayName: Ghost Pendant
 		Tooltip:
 			'''
 			"I can pass through anything. Literally."

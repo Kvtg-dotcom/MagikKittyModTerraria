@@ -2,6 +2,7 @@ using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
 using MagikKittyMod.Content.Projectiles;
+using MagikKittyMod.Content.Items.Materials;
 
 namespace MagikKittyMod.Content.Items.Weapons
 {
@@ -33,6 +34,15 @@ namespace MagikKittyMod.Content.Items.Weapons
 			CreateRecipe()
 				.AddIngredient(ItemID.SoulofLight, 6)
 				.AddIngredient(ItemID.CobaltBar, 12)
+				.AddIngredient(ModContent.ItemType<EstrellaEspectral>(), 1)
+				.AddTile(TileID.Anvils)
+				.Register();
+			
+			// Alternativa
+			CreateRecipe()
+				.AddIngredient(ItemID.SoulofLight, 6)
+				.AddIngredient(ItemID.PalladiumBar, 12)
+				.AddIngredient(ModContent.ItemType<EstrellaEspectral>(), 1)
 				.AddTile(TileID.Anvils)
 				.Register();
 		}

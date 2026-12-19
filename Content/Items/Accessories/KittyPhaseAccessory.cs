@@ -27,11 +27,6 @@ namespace MagikKittyMod.Content.Items.Accessories
 
 		public override void AddRecipes()
 		{
-			// Nota: pediste "Shimmer Gun" como ingrediente, pero ese objeto se añadió en
-			// Terraria 1.4.5 y tModLoader (a fecha de este mod) sigue en la rama 1.4.4,
-			// así que ItemID.ShimmerGun no existe todavía para modding. Uso en su lugar
-			// el Slime Gun (el arma vainilla con la que se fabrica el Shimmer Gun
-			// sumergiéndola en Shimmer), que es el sustituto más fiel disponible.
 			CreateRecipe()
 				.AddIngredient(ItemID.CrossNecklace, 1)
 				.AddIngredient(ModContent.ItemType<EstrellaEspectral>(), 1)

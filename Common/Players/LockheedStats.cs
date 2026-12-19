@@ -27,8 +27,8 @@ namespace MagikKittyMod.Common.Players
 		public static readonly int MaxLevel = 60;
 
 		// Tope de nivel segun el progreso del mundo.
-		public const int PreHardmodeMaxLevel = 15;   // antes del Hardmode
-		public const int HardmodeMaxLevel = 32;      // en Hardmode, antes de vencer a Moon Lord
+		public const int PreHardmodeMaxLevel = 13;   // antes del Hardmode
+		public const int HardmodeMaxLevel = 30;      // en Hardmode, antes de vencer a Moon Lord
 
 		// Nivel maximo permitido ahora mismo en este mundo (MaxLevel = 60 tras Moon Lord).
 		public static int CurrentMaxLevel
