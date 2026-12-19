@@ -13,7 +13,7 @@ y **Kitty Pryde**, más el dragón **Lockheed**.
 3. Abre tModloader y actívalo en la lista de mods.
 
 **Manualmente**
-1. Localiza tu carpeta ModSources (normalmente Documents/My Games/Terraria/tModLoader/ModSources).
+1. Localiza tu carpeta ModSources (normalmente Documents/MyGames/Terraria/tModLoader/ModSources).
 2. Copia toda esta carpeta MagikKittyMod dentro de ModSources.
 3. Abre tModLoader → pestaña Mod Sources → pulsa Build + Reload sobre "MagikKittyMod".
 4. Actívalo en la lista de mods.
@@ -211,6 +211,6 @@ Sobre el personaje, mientras lleves el accesorio correspondiente:
 
 ## Nota
 
-Este proyecto fue creado a mediados de agosto, pero se quedó estancado hasta inicios de Diciembre que vi un video de youtube sobre un mod de Cíclope ([este](https://youtube.com/short/GlippqbX95w?is=h1PIJE60qRObi301))y eso me hizo retomar el mod. Me inspiré en su barra de cooldown para hacer la mía propia, aunque, si los comparas, obviamente su mod es mejor.
+Este proyecto fue creado a mediados de agosto, pero se quedó estancado hasta inicios de Diciembre que vi un video de youtube sobre un mod de Cíclope ([este](https://youtube.com/shorts/GlippqbX95w)) y eso me hizo retomar el mod. Me inspiré en su barra de cooldown para hacer la mía propia, aunque, si los comparas, obviamente su mod es mejor.
 
 Luego, quería decir que el código del mod estuvo fuertemente apoyado por la IA, ya que mi conocimiento del lenguaje de programación `C#` es casi nulo; sin embargo, al progresar con el mod he empezado a comprender mejor su estructura. En cambio, lo que casi no ha hecho la IA es el pixel art (excepto los sprites del portal y el ataque del arma de Kitty). Sin nada más que decir, espero que disfrutes del mod tanto como yo.

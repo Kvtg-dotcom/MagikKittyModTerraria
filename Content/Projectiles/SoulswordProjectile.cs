@@ -4,6 +4,7 @@ using Terraria;
 using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
+using Terraria.Audio;
 
 namespace MagikKittyMod.Content.Projectiles
 {
@@ -24,13 +25,11 @@ namespace MagikKittyMod.Content.Projectiles
 		// de un rectangulo, asi la hitbox encaja con el nucleo brillante del tajo.
 		private static readonly Vector2[] Arc =
 		{
-			new Vector2(-6.8f, -44f),
-			new Vector2( 0.6f, -30f),
-			new Vector2( 4.7f, -15f),
+			new Vector2( 0.6f, 25f),
+			new Vector2( 4.7f, 15f),
 			new Vector2( 6.0f,   0f),
-			new Vector2( 4.7f,  15f),
-			new Vector2( 0.6f,  30f),
-			new Vector2(-6.8f,  44f),
+			new Vector2( 4.7f,  -15f),
+			new Vector2( 0.6f,  -25f),
 		};
 
 		// Grosor de la zona que hace dano (el nucleo mide unos 20 px en el centro).
@@ -52,7 +51,7 @@ namespace MagikKittyMod.Content.Projectiles
 			Projectile.height = 32;
 			Projectile.DamageType = DamageClass.Melee;
 			Projectile.friendly = true;
-			Projectile.tileCollide = false;
+			Projectile.tileCollide = true;
 			Projectile.ignoreWater = true;
 			Projectile.penetrate = 3;
 			Projectile.timeLeft = 25;
@@ -102,6 +101,34 @@ namespace MagikKittyMod.Content.Projectiles
 			}
 
 			return false;
+		}
+
+		public override bool OnTileCollide(Vector2 oldVelocity)
+		{
+    		// 1. Calcular el punto de colisión (posición antes del impacto)
+    		Vector2 hitPos = Projectile.Center - oldVelocity;
+
+    		// 2. Generar partículas con Dust.NewDustPerfect (posición y velocidad precisas)
+    		for (int i = 0; i < 16; i++)
+    		{
+        		Vector2 vel = Main.rand.NextVector2Circular(4f, 4f);
+        		Dust d = Dust.NewDustPerfect(
+           	 		hitPos,
+            		DustID.YellowTorch,
+            		vel,
+            		100,          // alpha
+            		default,      // color
+            		1.6f          // scale (dentro del rango recomendado)
+        		);
+        		d.noGravity = true;
+        		d.velocity *= 1.8f;
+    		}
+
+    		// 3. Iluminación y sonido
+    		Lighting.AddLight(hitPos, 1f, 0.85f, 0.25f);
+    		SoundEngine.PlaySound(SoundID.Item10, hitPos);
+
+    		return true; // destruir el proyectil
 		}
 
 		public override bool PreDraw(ref Color lightColor)
