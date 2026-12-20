@@ -274,7 +274,7 @@ namespace MagikKittyMod.Common.Players
 			// --- Kitty: activar intangibilidad / atravesar paredes ---
 			if (MagikKittyMod.KittyPhaseKeybind.JustPressed)
 			{
-				if (!magikAccessoryEquipped)
+				if (!kittyAccessoryEquipped)
     			{
       				return;
     			}
@@ -502,8 +502,7 @@ namespace MagikKittyMod.Common.Players
 			}
 			else if (kittyCapePlaced)
 			{
-				// Te has quitado la chaqueta: si la capa/tinte siguen siendo
-				// los que colocamos nosotros, los retiramos también.
+				// Te has quitado la chaqueta: si la capa/tinte siguen siendo los que colocamos nosotros, los retiramos también.
 				if (Player.armor[13].type == PrinceCapeID)
 					Player.armor[13] = new Item();
 
